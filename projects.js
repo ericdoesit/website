@@ -54,7 +54,7 @@ var PROJECTS = {
         blocks: [
           { type: 'lede', body: 'Click a frame or thumbnail to step through.' },
           { type: 'storyboards', items: [
-            { title: 'Influencer Wall · Blender', src: 'images/effies/storyboards/influencer-blender', count: 8 },
+            { title: 'Influencer Wall · Blender', src: 'images/effies/storyboards/influencer-layout', count: 8 },
             { title: 'Influencer Wall · Final', src: 'images/effies/storyboards/influencer', count: 8 }
           ] },
           { type: 'caption', body: 'Laid out in Blender, finished in After Effects, with the same camera in both.' },
