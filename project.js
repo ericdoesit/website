@@ -94,6 +94,10 @@ function renderBlock(block) {
       return `<div class="figma-embed fade-in"><div class="figma-embed__inner"><iframe src="${block.src}" title="Figma design" allowfullscreen></iframe></div></div>`;
     case 'link':
       return `<div class="section-link fade-in"><a class="section-link-btn" href="${block.url}" target="_blank" rel="noopener">${block.label}</a></div>`;
+    case 'figures':
+      return `<div class="ag-figures fade-in">${block.items.map(f => `<figure class="ag-figures__item" style="flex:${f.ratio}"><img class="image-thumb" src="${f.src}" alt="${f.alt || ''}" loading="lazy">${f.caption ? `<figcaption class="section-caption">${f.caption}</figcaption>` : ''}</figure>`).join('')}</div>`;
+    case 'figure':
+      return `<figure class="ag-figure fade-in" style="--figure-max:${block.maxWidth || 720}px"><img class="image-thumb" src="${block.src}" alt="${block.alt || ''}" loading="lazy">${block.caption ? `<figcaption class="section-caption">${block.caption}</figcaption>` : ''}</figure>`;
     case 'lede':
       return `<p class="ag-lede fade-in">${block.body}</p>`;
     case 'facts':

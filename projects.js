@@ -17,14 +17,21 @@ var PROJECTS = {
           { type: 'facts', items: [
             ['Format', '3:00 · 16:9 · 30 fps'],
             ['Build', '147 comps · 1,400+ layers'],
-            ['Captions', '40 timed to VO'],
-            ['Versions', '39 rounds, each logged']
+            ['Captions', '40 timed to VO']
           ] },
           { type: 'cards', items: [
             ['Subtitles', 'Transcribed locally, built as caption layers and retimed automatically whenever the VO changed.'],
             ['Three results comps', 'Count-up data cards that stayed locked to the VO through every re-cut.'],
             ['Text animation', 'Titles and labels built to my direction, word by word.'],
             ['Directed through my tools', 'Every ease came by name from my Ease Library, so a note became an exact edit.']
+          ] },
+          { type: 'figures', items: [
+            { src: 'images/effies/ease-library-cubicin.webp', ratio: 1.048,
+              alt: 'Easy Does It Ease Library panel in After Effects: a curve editor beside a grid of named easing presets',
+              caption: 'Ease Library: every move came from one of these named curves, so motion stays consistent across all 147 comps.' },
+            { src: 'images/effies/power-layers-geometric.webp', ratio: 0.668,
+              alt: 'Easy Does It Power Layers panel in After Effects: layer start times staggered on a shrinking geometric curve',
+              caption: 'Power Layers: staggers on a set curve, so every cascade keeps the same rhythm.' }
           ] }
         ]
       },
@@ -44,7 +51,7 @@ var PROJECTS = {
         blocks: [
           { type: 'quote', text: 'The prompt is only as good as the designer writing it.' },
           { type: 'concepts', items: [
-            ['Design and motion vocabulary', 'Naming the ease, the stagger, the hierarchy and the hold turns a vague ask into exact direction. “Land it on Launch_Land_Long” gets the move I mean.'],
+            ['Design and motion vocabulary', 'Knowing the right terms turns a vague ask into exact direction. “Ease in hard, settle slowly, stagger each word by three frames” gets the move I mean.'],
             ['References that fit the brief', 'I source references that match the project’s goals and theme, then point the agent at the technique. The “Open Letters” title came from a breakdown of reference titles I chose.']
           ] }
         ]
@@ -54,10 +61,11 @@ var PROJECTS = {
         blocks: [
           { type: 'lede', body: 'Click a frame or thumbnail to step through.' },
           { type: 'storyboards', items: [
-            { title: 'Influencer Wall · Blender', src: 'images/effies/storyboards/influencer-layout', count: 8 },
+            { title: 'Influencer Wall · 2D in After Effects', src: 'images/effies/storyboards/influencer-2d', count: 8 },
+            { title: 'Influencer Wall · 3D in Blender', src: 'images/effies/storyboards/influencer-layout', count: 8 },
             { title: 'Influencer Wall · Final', src: 'images/effies/storyboards/influencer', count: 8 }
           ] },
-          { type: 'caption', body: 'Laid out in Blender, finished in After Effects, with the same camera in both.' },
+          { type: 'caption', body: 'I animated the wall in 2D in After Effects first. Claude then rebuilt it in 3D in Blender from that animation, and scripts baked the camera and every screen back into After Effects. All three boards show the same moments.' },
           { type: 'storyboards', items: [
             { title: 'Propaganda Open', src: 'images/effies/storyboards/propaganda', count: 8 },
             { title: 'Earned Media', src: 'images/effies/storyboards/headlines', count: 8 }

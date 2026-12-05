@@ -1213,7 +1213,8 @@ img.image-thumb {
 
 .ag-facts {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
   gap: clamp(16px, 2vw, 24px);
   padding: 0 20px clamp(16px, 3vw, 28px);
   margin: 0;
@@ -1238,7 +1239,7 @@ img.image-thumb {
 }
 
 @media (max-width: 768px) {
-  .ag-facts { grid-template-columns: repeat(2, 1fr); }
+  .ag-facts { grid-auto-flow: row; grid-template-columns: repeat(2, 1fr); }
 }
 
 /* Project block: pipeline diagram */
@@ -1410,8 +1411,8 @@ img.image-thumb {
 /* Project block: storyboard viewers */
 .ag-boards {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 10px;
+  grid-template-columns: 1fr;
+  gap: clamp(32px, 5vw, 64px);
   padding: 10px 20px;
 }
 
@@ -1491,5 +1492,45 @@ img.image-thumb {
 }
 
 @media (max-width: 768px) {
-  .ag-boards { grid-template-columns: 1fr; gap: 32px; }
+}
+
+/* Project block: single capped figure */
+.ag-figure {
+  max-width: var(--figure-max, 720px);
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+
+.ag-figure .section-caption {
+  padding: 12px 0 0;
+}
+
+/* Project block: row of figures at equal height (flex = width/height ratio) */
+.ag-figures {
+  display: flex;
+  gap: clamp(16px, 3vw, 40px);
+  align-items: flex-start;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+
+.ag-figures__item {
+  min-width: 0;
+  margin: 0;
+}
+
+.ag-figures__item img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ag-figures__item .section-caption {
+  padding: 12px 0 0;
+}
+
+@media (max-width: 700px) {
+  .ag-figures { flex-direction: column; align-items: center; }
+  .ag-figures__item { flex: none !important; width: 100%; max-width: 480px; }
 }
