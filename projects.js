@@ -1,4 +1,94 @@
 var PROJECTS = {
+  'agentic-motion': {
+    year: 2026,
+    tags: ['motion', '3d'],
+    categoryLabel: 'Agentic Process',
+    title: 'Agentic Motion Workflow',
+    shortDescription: 'Eric Zunkley directs AI agents inside After Effects and Blender to speed up motion production, shown on an award-submission campaign recap.',
+    deliverable: 'AI agents working inside After Effects and Blender to speed up production.',
+    challenge: 'Motion production is slow: hundreds of keyframes, format versions and late changes, all on tight deadlines.',
+    solution: 'I connected Claude Code to live After Effects and Blender, then taught it my tools, my easing and my QC standards.',
+    logic: 'The agent handles the mechanical work fast, so my time goes to concept and craft. It works in my style, so the speed costs nothing in quality.',
+    sections: [
+      {
+        label: 'Case Study: Who Should Pay',
+        blocks: [
+          { type: 'lede', body: "A three-minute campaign recap for an awards submission, built with an agent working live in After Effects. I art directed. The agent built, timed and checked." },
+          { type: 'facts', items: [
+            ['Format', '3:00 · 16:9 · 30 fps'],
+            ['Build', '147 comps · 1,400+ layers'],
+            ['Captions', '40 timed to VO'],
+            ['Versions', '39 rounds, each logged']
+          ] },
+          { type: 'cards', items: [
+            ['Subtitles', 'Transcribed locally, built as caption layers and retimed automatically whenever the VO changed.'],
+            ['Three results comps', 'Count-up data cards that stayed locked to the VO through every re-cut.'],
+            ['Text animation', 'Titles and labels built to my direction, word by word.'],
+            ['Directed through my tools', 'Every ease came by name from my Ease Library, so a note became an exact edit.']
+          ] }
+        ]
+      },
+      {
+        label: 'Faster Production',
+        blocks: [
+          { type: 'concepts', items: [
+            ['Versions without the wait', 'Format variants, frame-rate conforms and captions run while I keep designing.'],
+            ['Notes applied on the spot', 'Review feedback becomes exact keyframe changes right away, each one undoable.'],
+            ['Cleaner first cuts', 'An automated QC pass catches pops, overlaps and unreadable type before review.'],
+            ['Speed without losing style', 'The agent animates with my measured curves and timing, so fast still looks like my work.']
+          ] }
+        ]
+      },
+      {
+        label: 'The Craft Behind The Prompt',
+        blocks: [
+          { type: 'quote', text: 'The prompt is only as good as the designer writing it.' },
+          { type: 'concepts', items: [
+            ['Design and motion vocabulary', 'Naming the ease, the stagger, the hierarchy and the hold turns a vague ask into exact direction. “Land it on Launch_Land_Long” gets the move I mean.'],
+            ['References that fit the brief', 'I source references that match the project’s goals and theme, then point the agent at the technique. The “Open Letters” title came from a breakdown of reference titles I chose.']
+          ] }
+        ]
+      },
+      {
+        label: 'Storyboards',
+        blocks: [
+          { type: 'lede', body: 'Click a frame or thumbnail to step through.' },
+          { type: 'storyboards', items: [
+            { title: 'Influencer Wall · Blender', src: 'images/effies/storyboards/influencer-blender', count: 8 },
+            { title: 'Influencer Wall · Final', src: 'images/effies/storyboards/influencer', count: 8 }
+          ] },
+          { type: 'caption', body: 'Laid out in Blender, finished in After Effects, with the same camera in both.' },
+          { type: 'storyboards', items: [
+            { title: 'Propaganda Open', src: 'images/effies/storyboards/propaganda', count: 8 },
+            { title: 'Earned Media', src: 'images/effies/storyboards/headlines', count: 8 }
+          ] }
+        ]
+      },
+      {
+        label: 'The System',
+        blocks: [
+          { type: 'pipeline',
+            label: 'Pipeline: I direct Claude Code, which uses my tools, connects through MCP to After Effects and Blender, renders and proofs the result, and returns it to me for notes.',
+            loop: 'Review notes → next pass',
+            nodes: [
+              { kicker: 'Direction', title: 'Me', body: 'Brief and notes in plain language' },
+              { kicker: 'Agent', title: 'Claude Code', body: 'Works with my tools:', accent: true,
+                kit: ['Ease Library', 'Power Layers', 'What The FPS', 'Style profile', 'Craft skills'] },
+              { kicker: 'Bridge', title: 'MCP', body: 'Live link into the apps' },
+              { stack: [{ kicker: '2D', title: 'After Effects' }, { kicker: '3D', title: 'Blender' }] },
+              { kicker: 'Check', title: 'Render &amp; Proof', body: 'Frames and a 41-point QC pass' }
+            ] }
+        ]
+      },
+      {
+        label: 'Stack',
+        blocks: [
+          { type: 'pills', items: ['Claude Code', 'Model Context Protocol', 'After Effects', 'Blender', 'ExtendScript', 'Python', 'whisper.cpp', 'ffmpeg'] },
+          { type: 'credits', lines: ['After Effects connection built on the open-source <a href="https://github.com/solomondivyananth/aftereffects-mcp" target="_blank" rel="noopener">AE MCP Bridge</a> by Solomon Divyananth (MIT), configured and extended with my own tools.'] }
+        ]
+      }
+    ]
+  },
   'sharon-zunkley': {
       "year": 2025,
       "tags": [
