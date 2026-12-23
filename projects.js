@@ -1,4 +1,55 @@
 var PROJECTS = {
+  'kinetic-quotes': {
+    year: 2026,
+    tags: ['design', 'motion'],
+    categoryLabel: 'Design / Animation',
+    title: 'Kinetic Quotes',
+    shortDescription: 'An experimental kinetic typography piece driven by code — built from a custom layout, motion, and easing system and rendered live in the browser.',
+    deliverable: 'Code-driven kinetic typography study, playable live in the browser.',
+    challenge: 'Explore whether expressive, music-synced kinetic typography — with the weight, pacing, and tactile timing of traditional motion design — can live natively as lightweight web code.',
+    solution: 'Designed a modular typographic language paired with reusable motion behaviors, custom easing curves, and real-time physics, then choreographed each cut to the beat.',
+    logic: 'Treating layout, animation primitives, and easing curves as a shared design system turns a sequence of distinct visual worlds into one cohesive piece that plays crisply at any resolution.',
+    sections: [
+      {
+        label: 'Interactive Piece',
+        blocks: [
+          { type: 'iframe', src: 'embeds/kinetic-quotes/index.html', ratio: '16/9', title: 'Kinetic Quotes — Live Web Player' },
+          { type: 'caption', body: 'Rendered live as pure vector typography, SVG geometry, and real-time 2D physics directly in the browser — scales to any screen size or resolution with zero quality loss. Press Play to watch with audio.' },
+          { type: 'credits', lines: ['Music: Bacao Rhythm &amp; Steel Band — “Love For The Sake Of Dub”'] }
+        ]
+      },
+      {
+        label: 'System & Craft',
+        blocks: [
+          { type: 'lede', body: 'An experimental study bridging editorial graphic design and programmatic animation — built as resolution-independent vector graphics that stay razor-sharp at any scale.' },
+          { type: 'facts', items: [
+            ['Format', '0:26 · 16:9 · 30 fps · Live Vector'],
+            ['Resolution', 'Infinite — scales with zero quality loss'],
+            ['Payload', '~1.5 MB self-contained web bundle']
+          ] },
+          { type: 'cards', items: [
+            ['Frame-first layout', 'Each sequence starts as a graphic composition — color palette, scale contrast, and typographic hierarchy locked before motion begins.'],
+            ['Reusable motion vocabulary', 'A curated library of distinct typographic behaviors — sliding pills, gravity-driven collisions, perspective tunnels, stacked slices, and rotating grids.'],
+            ['Authored easing curves', 'Every move pulls from a personal library of named curves and damped bounce behaviors, keeping landings smooth and consistent across styles.'],
+            ['Music-locked pacing', 'Cuts, reveals, and camera pushes are timed directly to the rhythm of the track so the typography feels choreographed rather than procedural.']
+          ] }
+        ]
+      },
+      {
+        label: 'Styleframes',
+        blocks: [
+          { type: 'images', columns: 2, items: [
+            'images/kinetic-quotes/frame-01-bubbles.webp',
+            'images/kinetic-quotes/frame-02-ballfall.webp',
+            'images/kinetic-quotes/frame-03-boxtunnel.webp',
+            'images/kinetic-quotes/frame-04-boxes.webp',
+            'images/kinetic-quotes/frame-05-lanes.webp',
+            'images/kinetic-quotes/frame-06-credit.webp'
+          ] }
+        ]
+      }
+    ]
+  },
   'agentic-motion': {
     year: 2026,
     tags: ['motion', '3d'],

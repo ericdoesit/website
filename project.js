@@ -92,10 +92,25 @@ function renderBlock(block) {
       return `<p class="section-caption fade-in">${block.body}</p>`;
     case 'figma':
       return `<div class="figma-embed fade-in"><div class="figma-embed__inner"><iframe src="${block.src}" title="Figma design" allowfullscreen></iframe></div></div>`;
+    case 'iframe':
+      return `<div class="section-block-video fade-in"><div class="video-embed" style="aspect-ratio:${block.ratio||'16/9'}"><iframe src="${block.src}" title="${block.title || 'Interactive player'}" allow="autoplay; fullscreen" allowfullscreen></iframe></div></div>`;
     case 'link':
       return `<div class="section-link fade-in"><a class="section-link-btn" href="${block.url}" target="_blank" rel="noopener">${block.label}</a></div>`;
     case 'figures':
       return `<div class="ag-figures fade-in">${block.items.map(f => `<figure class="ag-figures__item" style="flex:${f.ratio}"><img class="image-thumb" src="${f.src}" alt="${f.alt || ''}" loading="lazy">${f.caption ? `<figcaption class="section-caption">${f.caption}</figcaption>` : ''}</figure>`).join('')}</div>`;
+    case 'clips': {
+      // Self-hosted MP4s. Clips sit in one row, widths proportional to their
+      // aspect ratio so heights match. `autoplay` clips start muted with no
+      // controls; all others wait for play. `loop` repeats once started.
+      const clip = (c) => {
+        const attrs = (c.autoplay ? 'autoplay muted' : 'controls preload="metadata"') +
+          (c.loop ? ' loop' : '') + ' playsinline';
+        return `<figure class="ag-figures__item clip" style="flex:${c.ratio}">` +
+          `<video class="clip__video" src="${c.src}"${c.poster ? ` poster="${c.poster}"` : ''} ${attrs} style="aspect-ratio:${c.ratio}"></video>` +
+          (c.caption ? `<figcaption class="section-caption">${c.caption}</figcaption>` : '') + `</figure>`;
+      };
+      return `<div class="ag-figures ag-figures--clips fade-in">${block.items.map(clip).join('')}</div>`;
+    }
     case 'figure':
       return `<figure class="ag-figure fade-in" style="--figure-max:${block.maxWidth || 720}px"><img class="image-thumb" src="${block.src}" alt="${block.alt || ''}" loading="lazy">${block.caption ? `<figcaption class="section-caption">${block.caption}</figcaption>` : ''}</figure>`;
     case 'lede':
