@@ -1530,6 +1530,16 @@ img.image-thumb {
   padding: 12px 0 0;
 }
 
+.ag-figures--clips { max-width: 1240px; }
+
+.clip__video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #000;
+}
+
 @media (max-width: 700px) {
   .ag-figures { flex-direction: column; align-items: center; }
   .ag-figures__item { flex: none !important; width: 100%; max-width: 480px; }

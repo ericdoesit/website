@@ -23,7 +23,7 @@ var PROJECTS = {
         blocks: [
           { type: 'lede', body: 'An experimental study bridging editorial graphic design and programmatic animation — built as resolution-independent vector graphics that stay razor-sharp at any scale.' },
           { type: 'facts', items: [
-            ['Format', '0:26 · 16:9 · 30 fps · Live Vector'],
+            ['Format', '0:30 · 16:9 · 30 fps · Live Vector'],
             ['Resolution', 'Infinite — scales with zero quality loss'],
             ['Payload', '~1.5 MB self-contained web bundle']
           ] },
